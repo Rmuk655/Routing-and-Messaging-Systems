@@ -7,7 +7,7 @@ socket-based group messaging system in C++. The larger load-balancing project li
 |---|---|---|
 | [`routing-lab/`](routing-lab) | Two Ubuntu hosts and two VyOS routers on Linux bridges under QEMU/KVM, with static routing for IPv4 and IPv6 | 3-hop path, dual-stack ping and traceroute, iperf throughput, router and host configs |
 | [`messaging-system/`](messaging-system) | Group messaging with a TCP control channel, UDP multicast data path, IPv4 and IPv6, hostname resolution and TLS | Select-based I/O multiplexing, per-group multicast addresses, timestamps and timing on the echo service |
-| [LoadBalancerLab](https://github.com/Rmuk655/network-load-balancer-lab) | Discrete-event load-balancer simulator with a real-process deployment path and a Prequal paper reproduction | Separate repository |
+| [Prequal-Reproduction](https://github.com/Rmuk655/Prequal-Reproduction) | A reproduction of PReQuaL, a latency-aware load balancer for distributed services | Separate repository |
 
 ## Routing lab at a glance
 
