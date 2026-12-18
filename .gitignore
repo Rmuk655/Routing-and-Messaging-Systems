@@ -13,3 +13,10 @@ server.key
 .graphify/
 graphify-out/
 .tools/
+
+# Older root copies of the messaging system (current code lives in messaging-system/)
+/SSL.h
+/client.cpp
+/group.h
+/server.cpp
+/server.crt
