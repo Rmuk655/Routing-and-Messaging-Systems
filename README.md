@@ -1,4 +1,4 @@
-# Computer Networks
+# Routing and Messaging Systems
 
 Hands-on networking work in one place: a virtual routing lab built from Linux VMs and VyOS routers, and a
 socket-based group messaging system in C++. The larger load-balancing project lives in its own repository.
